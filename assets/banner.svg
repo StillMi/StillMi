@@ -1,68 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" fill="none" role="img" aria-label="StillMi">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="250" viewBox="0 0 1040 250" fill="none" role="img" aria-label="StillMi">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#070B14"/>
-      <stop offset="0.5" stop-color="#0A1120"/>
-      <stop offset="1" stop-color="#070B14"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1040" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05080F"/><stop offset="0.55" stop-color="#0A101C"/><stop offset="1" stop-color="#060A13"/>
     </linearGradient>
-
-    <linearGradient id="title" x1="200" y1="80" x2="800" y2="130" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#70A5FD"/>
-      <stop offset="0.5" stop-color="#A78BFA"/>
-      <stop offset="1" stop-color="#22D3EE"/>
-    </linearGradient>
-
-    <linearGradient id="rule" x1="330" y1="0" x2="670" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#70A5FD" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
-    </linearGradient>
-
-    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#4C7DF0" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#4C7DF0" stop-opacity="0"/>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#16223A" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3B6FE0" stop-opacity="0.30"/><stop offset="1" stop-color="#3B6FE0" stop-opacity="0"/>
     </radialGradient>
-
-    <filter id="glow" x="-30%" y="-120%" width="160%" height="340%">
-      <feGaussianBlur stdDeviation="7" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="name" x1="64" y1="150" x2="470" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7FB0FF"/><stop offset="0.55" stop-color="#A78BFA"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="700" y1="0" x2="1002" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7FB0FF" stop-opacity="0.15"/><stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.95"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="64" y1="0" x2="470" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.85"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="lift" x="-40%" y="-140%" width="180%" height="380%">
+      <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-
-    <!-- width starts at full so the title survives if SMIL never runs -->
-    <clipPath id="wipe">
-      <rect x="0" y="0" width="1000" height="220">
-        <animate attributeName="width" from="0" to="1000" dur="1.2s" begin="0.15s" fill="freeze"
-                 calcMode="spline" keySplines="0.22 0.61 0.36 1" keyTimes="0;1"/>
-      </rect>
-    </clipPath>
-
     <style>
-      @keyframes breathe { 0%,100% { opacity:.7 } 50% { opacity:1 } }
-      @keyframes rise    { 0% { opacity:0; transform:translateY(8px) } 100% { opacity:1; transform:translateY(0) } }
-      .halo { animation: breathe 9s ease-in-out infinite; }
-      .sub  { animation: rise .9s ease-out 1.2s both; }
+      @keyframes breathe { 0%,100% { opacity:.5 } 50% { opacity:.9 } }
+      .glow { animation: breathe 9s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect width="1000" height="220" fill="url(#bg)"/>
-  <g class="halo"><ellipse cx="500" cy="112" rx="330" ry="120" fill="url(#halo)"/></g>
+  <rect width="1040" height="250" fill="url(#bg)"/>
+  <rect width="1040" height="250" fill="url(#grid)" opacity="0.5"/>
+  <g class="glow"><ellipse cx="380" cy="110" rx="360" ry="130" fill="url(#glow)"/></g>
 
-  <text x="500" y="118" text-anchor="middle"
-        font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="82" font-weight="600"
-        letter-spacing="6" fill="#FFFFFF" opacity="0.04">StillMi</text>
+  <rect x="64" y="46" width="7" height="7" rx="1.5" fill="#22D3EE"/>
+  <text x="82" y="54" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11"
+        letter-spacing="3.6" fill="#5B7BA8">STILLMI</text>
 
-  <g clip-path="url(#wipe)">
-    <text x="500" y="118" text-anchor="middle"
-          font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="82" font-weight="600"
-          letter-spacing="6" fill="url(#title)" filter="url(#glow)">StillMi</text>
-  </g>
+  <text x="64" y="164" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif"
+        font-size="78" font-weight="600" letter-spacing="-1.5" fill="url(#name)" filter="url(#lift)">StillMi</text>
 
-  <text class="sub" x="500" y="156" text-anchor="middle"
-        font-family="Consolas, 'Courier New', monospace" font-size="13"
-        letter-spacing="4.5" fill="#8FA6C8">ANDROID · KERNEL · REVERSE · PATCH</text>
+  <text x="66" y="196" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12"
+        letter-spacing="2.6" fill="#7E95B8">ANDROID KERNEL · DTBO REVERSING · NEOFORGE · QQNT</text>
 
-  <rect x="330" y="180" width="340" height="1" fill="url(#rule)"/>
+  <rect x="64" y="216" width="300" height="1.5" fill="url(#rule)"/>
+
+    <rect x="700" y="121.0" width="2" height="8.0" rx="1" fill="url(#wave)" opacity="0.30"/>
+    <rect x="707" y="118.4" width="2" height="13.2" rx="1" fill="url(#wave)" opacity="0.35"/>
+    <rect x="714" y="116.8" width="2" height="16.4" rx="1" fill="url(#wave)" opacity="0.38"/>
+    <rect x="721" y="116.8" width="2" height="16.4" rx="1" fill="url(#wave)" opacity="0.38"/>
+    <rect x="728" y="117.7" width="2" height="14.7" rx="1" fill="url(#wave)" opacity="0.36"/>
+    <rect x="735" y="118.0" width="2" height="13.9" rx="1" fill="url(#wave)" opacity="0.36"/>
+    <rect x="742" y="116.8" width="2" height="16.3" rx="1" fill="url(#wave)" opacity="0.38"/>
+    <rect x="749" y="113.8" width="2" height="22.4" rx="1" fill="url(#wave)" opacity="0.44"/>
+    <rect x="756" y="110.0" width="2" height="30.0" rx="1" fill="url(#wave)" opacity="0.51"/>
+    <rect x="763" y="107.1" width="2" height="35.8" rx="1" fill="url(#wave)" opacity="0.56"/>
+    <rect x="770" y="106.4" width="2" height="37.2" rx="1" fill="url(#wave)" opacity="0.58"/>
+    <rect x="777" y="108.0" width="2" height="34.0" rx="1" fill="url(#wave)" opacity="0.55"/>
+    <rect x="784" y="110.8" width="2" height="28.5" rx="1" fill="url(#wave)" opacity="0.49"/>
+    <rect x="791" y="113.2" width="2" height="23.6" rx="1" fill="url(#wave)" opacity="0.45"/>
+    <rect x="798" y="112.3" width="2" height="25.3" rx="1" fill="url(#wave)" opacity="0.46"/>
+    <rect x="805" y="107.8" width="2" height="34.4" rx="1" fill="url(#wave)" opacity="0.55"/>
+    <rect x="812" y="102.8" width="2" height="44.3" rx="1" fill="url(#wave)" opacity="0.64"/>
+    <rect x="819" y="99.2" width="2" height="51.6" rx="1" fill="url(#wave)" opacity="0.71"/>
+    <rect x="826" y="97.8" width="2" height="54.3" rx="1" fill="url(#wave)" opacity="0.74"/>
+    <rect x="833" y="98.6" width="2" height="52.8" rx="1" fill="url(#wave)" opacity="0.72"/>
+    <rect x="840" y="100.2" width="2" height="49.7" rx="1" fill="url(#wave)" opacity="0.70"/>
+    <rect x="847" y="101.2" width="2" height="47.7" rx="1" fill="url(#wave)" opacity="0.68"/>
+    <rect x="854" y="100.9" width="2" height="48.2" rx="1" fill="url(#wave)" opacity="0.68"/>
+    <rect x="861" y="100.0" width="2" height="49.9" rx="1" fill="url(#wave)" opacity="0.70"/>
+    <rect x="868" y="99.8" width="2" height="50.3" rx="1" fill="url(#wave)" opacity="0.70"/>
+    <rect x="875" y="101.7" width="2" height="46.7" rx="1" fill="url(#wave)" opacity="0.67"/>
+    <rect x="882" y="105.5" width="2" height="39.0" rx="1" fill="url(#wave)" opacity="0.59"/>
+    <rect x="889" y="110.5" width="2" height="28.9" rx="1" fill="url(#wave)" opacity="0.50"/>
+    <rect x="896" y="111.5" width="2" height="27.0" rx="1" fill="url(#wave)" opacity="0.48"/>
+    <rect x="903" y="110.8" width="2" height="28.4" rx="1" fill="url(#wave)" opacity="0.49"/>
+    <rect x="910" y="108.8" width="2" height="32.5" rx="1" fill="url(#wave)" opacity="0.53"/>
+    <rect x="917" y="106.5" width="2" height="37.1" rx="1" fill="url(#wave)" opacity="0.58"/>
+    <rect x="924" y="105.3" width="2" height="39.3" rx="1" fill="url(#wave)" opacity="0.60"/>
+    <rect x="931" y="106.5" width="2" height="36.9" rx="1" fill="url(#wave)" opacity="0.57"/>
+    <rect x="938" y="109.8" width="2" height="30.4" rx="1" fill="url(#wave)" opacity="0.51"/>
+    <rect x="945" y="113.9" width="2" height="22.2" rx="1" fill="url(#wave)" opacity="0.43"/>
+    <rect x="952" y="117.2" width="2" height="15.7" rx="1" fill="url(#wave)" opacity="0.37"/>
+    <rect x="959" y="118.5" width="2" height="13.0" rx="1" fill="url(#wave)" opacity="0.35"/>
+    <rect x="966" y="118.1" width="2" height="13.8" rx="1" fill="url(#wave)" opacity="0.35"/>
+    <rect x="973" y="117.1" width="2" height="15.8" rx="1" fill="url(#wave)" opacity="0.37"/>
+    <rect x="980" y="117.0" width="2" height="16.0" rx="1" fill="url(#wave)" opacity="0.38"/>
+    <rect x="987" y="118.5" width="2" height="13.1" rx="1" fill="url(#wave)" opacity="0.35"/>
+    <rect x="994" y="121.0" width="2" height="8.0" rx="1" fill="url(#wave)" opacity="0.30"/>
+
+  <text x="976" y="222" text-anchor="end" font-family="Consolas, monospace" font-size="10"
+        letter-spacing="2" fill="#334866">SINCE 2020</text>
 </svg>

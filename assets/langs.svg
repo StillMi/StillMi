@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="180" viewBox="0 0 1040 180" fill="none" role="img" aria-label="Language mix">
+  <defs>
+    <linearGradient id="lb" x1="0" y1="0" x2="1040" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B111D"/><stop offset="1" stop-color="#080D16"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1039" height="179" rx="12" fill="url(#lb)" stroke="#1B2740"/>
+  <text x="64" y="44" font-family="Consolas, monospace" font-size="10.5" letter-spacing="3" fill="#5B7BA8">LANGUAGE MIX · BY BYTES</text>
+  <rect x="64.0" y="66" width="482.3" height="10" rx="5" fill="#178600" opacity="0.92"/>
+  <rect x="548.3" y="66" width="161.2" height="10" rx="5" fill="#00B4AB" opacity="0.92"/>
+  <rect x="711.5" y="66" width="55.5" height="10" rx="5" fill="#A97BFF" opacity="0.92"/>
+  <rect x="769.0" y="66" width="52.7" height="10" rx="5" fill="#3178C6" opacity="0.92"/>
+  <rect x="823.7" y="66" width="42.7" height="10" rx="5" fill="#B07219" opacity="0.92"/>
+  <rect x="868.4" y="66" width="105.6" height="10" rx="5" fill="#33415C" opacity="0.92"/>
+  <circle cx="69" cy="108" r="4.5" fill="#178600"/>
+  <text x="79" y="112" font-family="Consolas, monospace" font-size="11" fill="#8FA6C8">C# 53.1%</text>
+  <circle cx="219" cy="108" r="4.5" fill="#00B4AB"/>
+  <text x="229" y="112" font-family="Consolas, monospace" font-size="11" fill="#8FA6C8">Dart 17.9%</text>
+  <circle cx="369" cy="108" r="4.5" fill="#A97BFF"/>
+  <text x="379" y="112" font-family="Consolas, monospace" font-size="11" fill="#8FA6C8">Kotlin 6.3%</text>
+  <circle cx="519" cy="108" r="4.5" fill="#3178C6"/>
+  <text x="529" y="112" font-family="Consolas, monospace" font-size="11" fill="#8FA6C8">TypeScript 6%</text>
+  <circle cx="684" cy="108" r="4.5" fill="#B07219"/>
+  <text x="694" y="112" font-family="Consolas, monospace" font-size="11" fill="#8FA6C8">Java 4.9%</text>
+  <circle cx="834" cy="108" r="4.5" fill="#33415C"/>
+  <text x="844" y="112" font-family="Consolas, monospace" font-size="11" fill="#8FA6C8">other 11.8%</text>
+</svg>
