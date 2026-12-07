@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="StillMi — Starlight Workshop" />
+<img src="assets/banner.png" width="100%" alt="StillMi — Starlight Workshop featuring Gemini-chan" />
 
 <br />
 
@@ -21,7 +21,7 @@
 
 ## ✦ 关于我与技术栈
 
-<img align="right" src="assets/gemini-chan.png" width="210" alt="Gemini-chan illustration by ZipZipPipe" />
+<img align="right" src="assets/gemini-chan.png" width="215" alt="Gemini-chan illustration by ZipZipPipe" />
 
 > **拆解与修补。** 安卓内核与 DTBO、Minecraft 模组、QQNT 那一层，以及一些让手上设备听话一点的小工具。
 
@@ -29,7 +29,7 @@
 - 🎮 **游戏与模组**：Minecraft 1.21.1 NeoForge 模组开发、PCL 启动器补丁、游戏服务端与性能优化折腾
 - 🐋 **趣味日常**：给「大肥鱼」蓝鲸打磨专属人格、唤醒与桥接插件；设备是工具，工具该听人的
 
-### ✦ Languages
+<p><strong>✦ Languages</strong></p>
 
 <p>
   <img src="https://img.shields.io/badge/C%23-9B7BFF?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
@@ -45,7 +45,7 @@
   <img src="https://img.shields.io/badge/SourcePawn-F6AD55?style=flat-square&logo=steam&logoColor=0D1126" alt="SourcePawn" />
 </p>
 
-### ✦ Platforms & Tooling
+<p><strong>✦ Platforms &amp; Tooling</strong></p>
 
 <p>
   <img src="https://img.shields.io/badge/Android-131836?style=flat-square&logo=android&logoColor=6EE7B7" alt="Android" />
@@ -64,24 +64,18 @@
 
 ## ✦ 在做的事
 
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/StillMi/dtbo_charge_unlock"><img src="assets/c-dtbo.svg" width="100%" alt="dtbo_charge_unlock" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/StillMi/ds-harness-remote"><img src="assets/c-remote.svg" width="100%" alt="ds-harness-remote" /></a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/StillMi/enderportal"><img src="assets/c-ender.svg" width="100%" alt="enderportal" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/StillMi/PCLCE-Unlock"><img src="assets/c-pcl.svg" width="100%" alt="PCLCE-Unlock" /></a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/StillMi/LiteLoaderQQNT-fixed"><img src="assets/c-llqq.svg" width="100%" alt="LiteLoaderQQNT-fixed" /></a></td>
-<td width="50%" valign="top"><a href="https://github.com/StillMi/dafeiyu-plugins"><img src="assets/c-whale.svg" width="100%" alt="dafeiyu-plugins" /></a></td>
-</tr>
-</table>
-
-</div>
+<p align="center">
+  <a href="https://github.com/StillMi/dtbo_charge_unlock"><img src="assets/c-dtbo.svg" width="49%" alt="dtbo_charge_unlock" /></a>
+  <a href="https://github.com/StillMi/ds-harness-remote"><img src="assets/c-remote.svg" width="49%" alt="ds-harness-remote" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/StillMi/enderportal"><img src="assets/c-ender.svg" width="49%" alt="enderportal" /></a>
+  <a href="https://github.com/StillMi/PCLCE-Unlock"><img src="assets/c-pcl.svg" width="49%" alt="PCLCE-Unlock" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/StillMi/LiteLoaderQQNT-fixed"><img src="assets/c-llqq.svg" width="49%" alt="LiteLoaderQQNT-fixed" /></a>
+  <a href="https://github.com/StillMi/dafeiyu-plugins"><img src="assets/c-whale.svg" width="49%" alt="dafeiyu-plugins" /></a>
+</p>
 
 <details>
 <summary><b>✦ 展开查看全部仓库清单（12 项）</b></summary>
