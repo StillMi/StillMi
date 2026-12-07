@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/StillMi">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1400&color=7CE8FF&center=true&vCenter=true&multiline=false&width=760&height=42&lines=%E2%9C%A6+%E6%8B%86%E8%A7%A3%E4%B8%8E%E4%BF%AE%E8%A1%A5+%E2%80%94+%E8%AE%A9%E6%89%8B%E4%B8%8A%E6%AF%8F%E4%B8%80%E5%8F%B0%E8%AE%BE%E5%A4%87%E9%83%BD%E5%90%AC%E8%AF%9D%E4%B8%80%E7%82%B9;Android+Kernel+%2F+DTBO+Reversing+%C2%B7+KernelSU+Modules;Minecraft+1.21.1+NeoForge+Mods+%C2%B7+QQNT+Patches;%E6%B7%B1%E6%B5%B7%E6%98%9F%E5%85%89%E4%B8%8E%E5%A4%A7%E8%82%A5%E9%B1%BC+%C2%B7+Still+Tinkering+Since+2020" alt="Typing Slogan" />
+  <img src="https://readme-typing-svg.demolab.com?font=ZCOOL+KuaiLe&size=22&duration=3200&pause=1400&color=7CE8FF&center=true&vCenter=true&multiline=false&width=760&height=48&lines=%E7%9B%AE%E5%89%8D%E5%92%8C+Gemini+%E9%85%B1%E4%B8%80%E8%B5%B7%E5%BC%80%E5%8F%91%E4%B8%AD+%E2%9C%A6;%E6%8B%86%E8%A7%A3%E4%B8%8E%E4%BF%AE%E8%A1%A5+%E2%80%94+%E8%AE%A9%E6%89%8B%E4%B8%8A%E6%AF%8F%E4%B8%80%E5%8F%B0%E8%AE%BE%E5%A4%87%E9%83%BD%E5%90%AC%E8%AF%9D%E4%B8%80%E7%82%B9;Android+Kernel+%2F+DTBO+%C2%B7+NeoForge+%C2%B7+QQNT;%E6%B7%B1%E6%B5%B7%E6%98%9F%E5%85%89%E4%B8%8E%E5%A4%A7%E8%82%A5%E9%B1%BC+%C2%B7+Still+Tinkering+Since+2020" alt="Typing Slogan" />
 </a>
 
 <br />
@@ -14,6 +14,7 @@
 <img src="https://img.shields.io/badge/NeoForge-1.21.1-7CE8FF?style=for-the-badge&logo=minecraft&logoColor=0D1126&labelColor=131836" alt="NeoForge 1.21.1" />
 <img src="https://img.shields.io/badge/KernelSU-Module-B794F4?style=for-the-badge&logo=linux&logoColor=0D1126&labelColor=131836" alt="KernelSU" />
 <img src="https://img.shields.io/badge/QQNT-Patch-FF8CC6?style=for-the-badge&logo=electron&logoColor=0D1126&labelColor=131836" alt="QQNT Patch" />
+<img src="https://img.shields.io/badge/Co--op-Gemini%E9%85%B1-FFD166?style=for-the-badge&logo=googlegemini&logoColor=0D1126&labelColor=131836" alt="Co-op with Gemini-chan" />
 
 </div>
 
@@ -25,6 +26,7 @@
 
 > **拆解与修补。** 安卓内核与 DTBO、Minecraft 模组、QQNT 那一层，以及一些让手上设备听话一点的小工具。
 
+- ✨ **开发搭档**：目前和 **Gemini 酱** 一起开发中
 - 🔭 **当前聚焦**：小米 / Android 内核与 DTBO 设备树调优、KernelSU 模块、P2P 远程工作区工具与 AI 插件生态
 - 🎮 **游戏与模组**：Minecraft 1.21.1 NeoForge 模组开发、PCL 启动器补丁、游戏服务端与性能优化折腾
 - 🐋 **趣味日常**：给「大肥鱼」蓝鲸打磨专属人格、唤醒与桥接插件；设备是工具，工具该听人的
