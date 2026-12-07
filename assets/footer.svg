@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="108" viewBox="0 0 1200 108" fill="none" role="img" aria-label="StillMi Starlight Footer">
+  <defs>
+    <clipPath id="fclip">
+      <rect x="0" y="0" width="1200" height="108" rx="16"/>
+    </clipPath>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#090D20"/>
+      <stop offset="0.5" stop-color="#131738"/>
+      <stop offset="1" stop-color="#0A0E22"/>
+    </linearGradient>
+    <linearGradient id="fwave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7CE8FF" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#B794F4" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FF8CC6" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="fwave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF8CC6" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#7CE8FF" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#B794F4" stop-opacity="0.20"/>
+    </linearGradient>
+    <style>
+      @keyframes starPulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+      .sp { animation: starPulse 4s ease-in-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="108" fill="url(#fbg)"/>
+    <path d="M0 68 C220 26, 420 98, 660 56 C860 22, 1040 86, 1200 44 L1200 108 L0 108 Z" fill="url(#fwave1)"/>
+    <path d="M0 80 C260 52, 460 104, 740 68 C940 42, 1080 90, 1200 62 L1200 108 L0 108 Z" fill="url(#fwave2)"/>
+    <path class="sp" d="M240 28 Q241 34 247 35 Q241 36 240 42 Q239 36 233 35 Q239 34 240 28 Z" fill="#7CE8FF"/>
+    <path class="sp" d="M960 24 Q961 30 967 31 Q961 32 960 38 Q959 32 953 31 Q959 30 960 24 Z" fill="#FF8CC6"/>
+    <text x="600" y="48" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif" font-size="14.5" letter-spacing="1.6" fill="#F0F5FF">✦  2020 年起 · 设备是工具，工具该听人的。  ✦</text>
+    <text x="600" y="75" text-anchor="middle" font-family="Consolas, monospace" font-size="11" letter-spacing="2.4" fill="#C7D6FA">STILLMI · STARLIGHT WORKSHOP</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="106.5" rx="15.25" stroke="#2A315E" stroke-width="1.2"/>
+</svg>
